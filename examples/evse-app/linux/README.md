@@ -45,6 +45,10 @@ details.
     MQTT bridge to EVerest, so the development package must be present on the
     build host.
 
+-   To cross-compile for an `aarch64` EVerest target in Docker, see
+    [docker/README.md](docker/README.md). Its container already includes
+    `libmosquitto` for the host and the `aarch64` sysroot.
+
 -   To delete generated executable, libraries and object files use:
 
                 $ cd ~/connectedhomeip/examples/evse-app/linux
